@@ -8,41 +8,51 @@
 </h2> 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Full+Stack+Development;Exploring+realms+of+AI+and+ML;Creating+meaningful+applications&font=Fira%20Code&center=true&width=500&height=50&duration=4000&pause=1000" alt="README Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineer;Building+scalable+applications;Exploring+AI+and+LLMs&font=Fira%20Code&center=true&width=500&height=50&duration=4000&pause=1000" alt="README Typing SVG">
 </p>
 
+<!-- Languages -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-05122A?style=flat&logo=Java&logoColor=FFA518"/>
+  <img src="https://img.shields.io/badge/Java-05122A?style=flat&logo=openjdk"/>
+  <img src="https://img.shields.io/badge/Go-05122A?style=flat&logo=go"/>
   <img src="https://img.shields.io/badge/Python-05122A?style=flat&logo=python"/>
-  <img src="https://img.shields.io/badge/C-05122A?style=flat&logo=c"/>
   <img src="https://img.shields.io/badge/JavaScript-05122A?style=flat&logo=javascript"/>
+  <img src="https://img.shields.io/badge/TypeScript-05122A?style=flat&logo=typescript"/>
   <img src="https://img.shields.io/badge/SQL-05122A?style=flat&logo=postgresql"/>
   <img src="https://img.shields.io/badge/Bash-05122A?style=flat&logo=gnubash"/>
 </p>
 
+<!-- Frameworks -->
 <p align="center">
   <img src="https://img.shields.io/badge/React-05122A?style=flat&logo=react"/>
+  <img src="https://img.shields.io/badge/Next.js-05122A?style=flat&logo=next.js"/>
+  <img src="https://img.shields.io/badge/Node.js-05122A?style=flat&logo=node.js"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-05122A?style=flat&logo=springboot"/>
   <img src="https://img.shields.io/badge/Flask-05122A?style=flat&logo=flask"/>
   <img src="https://img.shields.io/badge/Django-05122A?style=flat&logo=django"/>
-  <img src="https://img.shields.io/badge/ExpressJS-05122A?style=flat&logo=express"/>
-  <img src="https://img.shields.io/badge/Node.js-05122A?style=flat&logo=node.js"/>
-  <img src="https://img.shields.io/badge/NumPy-05122A?style=flat&logo=numpy"/>
-  <img src="https://img.shields.io/badge/Pandas-05122A?style=flat&logo=pandas"/>
-  <img src="https://img.shields.io/badge/Matplotlib-05122A?style=flat&logo=matplotlib"/>
+  <img src="https://img.shields.io/badge/GraphQL-05122A?style=flat&logo=graphql"/>
 </p>
 
+<!-- Databases & Infrastructure -->
 <p align="center">
   <img src="https://img.shields.io/badge/MongoDB-05122A?style=flat&logo=mongodb"/>
   <img src="https://img.shields.io/badge/MySQL-05122A?style=flat&logo=mysql"/>
   <img src="https://img.shields.io/badge/PostgreSQL-05122A?style=flat&logo=postgresql"/>
+  <img src="https://img.shields.io/badge/Redis-05122A?style=flat&logo=redis"/>
+  <img src="https://img.shields.io/badge/Kafka-05122A?style=flat&logo=apachekafka"/>
+  <img src="https://img.shields.io/badge/AWS-05122A?style=flat&logo=amazonaws"/>
+  <img src="https://img.shields.io/badge/Azure-05122A?style=flat&logo=microsoftazure"/>
+  <img src="https://img.shields.io/badge/Docker-05122A?style=flat&logo=docker"/>
 </p>
 
+<!-- Tools -->
 <p align="center">
   <img src="https://img.shields.io/badge/Git-05122A?style=flat&logo=git"/>
-  <img src="https://img.shields.io/badge/VS%20Code-05122A?style=flat&logo=visualstudiocode"/>
   <img src="https://img.shields.io/badge/Linux-05122A?style=flat&logo=linux"/>
-  <img src="https://img.shields.io/badge/Windows-05122A?style=flat&logo=windows"/>
+  <img src="https://img.shields.io/badge/Jest-05122A?style=flat&logo=jest"/>
+  <img src="https://img.shields.io/badge/Grafana-05122A?style=flat&logo=grafana"/>
 </p>
+
 <h4 align='center' font-weight=300> 
   If you want to connect!
 </h4>
@@ -55,5 +65,3 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
-
-
